@@ -1,4 +1,4 @@
-package ureca.ureca_java;
+package ureca.ureca_java.CH01;
 
 public class VarWhereTest {
 
